@@ -82,7 +82,7 @@ C32 GND_PSU N007 470p
 R30 SHDN CMP 27k
 R7 VRF CMP 2.2k
 C2 N009 REF 22n
-C5 VISO GND_PSU 100µ Rser=35m Lser=10n
+C5 VISO GND_PSU 470µ Rser=35m Lser=10n
 C18 VISO GND_PSU 10µ Rser=5m Lser=2n
 C29 VISO GND_PSU 0.1µ Rser=15m Lser=1.5n
 L11 netural AC_HOT 10H Rser=20m
@@ -260,7 +260,7 @@ K4 L11 L12 0.99
 .meas tran I_L1_rms      RMS I(L1)                      FROM 165m TO 198.333m
 .meas tran I_L5_rms      RMS I(L5)                      FROM 165m TO 198.333m
 .meas tran I_L5_pk       MAX abs(I(L5))                 FROM 165m TO 198.333m
-.save V(+V) V(-V) V(AC_HOT) V(D1A) V(D1C) V(D3A) V(D3C) V(Drain1) V(Drain2) V(GND_PSU) V(PIN) V(Source) V(VCC) V(VISO) V(netural) I(B1) I(B2) I(B_AC) I(C22) I(C4) I(D1) I(D3) I(L1) I(L2) I(L5) I(R13) I(R14) I(R21) I(R28) I(R3) I(R4) Id(M1) Id(M2)
+* .save V(+V) V(-V) V(AC_HOT) V(D1A) V(D1C) V(D3A) V(D3C) V(Drain1) V(Drain2) V(GND_PSU) V(PIN) V(Source) V(VCC) V(VISO) V(netural) I(B1) I(B2) I(B_AC) I(C22) I(C4) I(D1) I(D3) I(L1) I(L2) I(L5) I(R13) I(R14) I(R21) I(R28) I(R3) I(R4) Id(M1) Id(M2)
 * Library below included based on ModelFile attribute of instance X§U2 (C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\optocoupler.asy)
 .lib BJT_5mA.lib
 * Library below included based on ModelFile attribute of instance X§U1 (C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\TL431.asy)
