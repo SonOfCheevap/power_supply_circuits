@@ -1,7 +1,9 @@
 LTspice 26.1.1 for Windows
 Circuit: C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
-Start Time: Wed Dec 16 11:46:29 2026
+Start Time: Wed Dec 16 13:50:24 2026
 Options:method=gear trtol=7 cshunt=1p reltol=0.003 vntol=1m abstol=1u
+
+.step vtarget=5
 solver = Normal
 Maximum thread count: 12
 tnom = 27
@@ -14,7 +16,6 @@ volttol = 0.001
 C4: Increased Cpar to 4.7e-10
 C9: Increased Cpar to 1e-11
 C10: Increased Cpar to 1e-13
-C5: Increased Cpar to 1e-09
 C12: Increased Cpar to 4.7e-10
 C13: Increased Cpar to 1e-11
 C14: Increased Cpar to 1e-13
@@ -23,27 +24,13 @@ C20: Increased Cpar to 1e-11
 C21: Increased Cpar to 1e-13
 C22: Increased Cpar to 4.7e-10
 C23: Increased Cpar to 4.7e-10
-C24: Increased Cpar to 4.7e-10
-C25: Increased Cpar to 4.7e-10
-C26: Increased Cpar to 4.7e-10
 C15: Increased Cpar to 4.7e-10
 C16: Increased Cpar to 1e-11
 C17: Increased Cpar to 1e-13
-C18: Increased Cpar to 1e-09
-WARNING: Node netural is floating.
-WARNING: Node u1:5 is floating.
-
-Direct Newton iteration succeeded in finding operating point.
-
-Simulation stopped by user.
-Total elapsed time: 24.727 seconds.
-Total iterations: 1047430
-
-Files loaded:
-C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
-C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.dio
-C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.bjt
-C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.mos
-C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\BJT_5mA.lib
-C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\TL431.mod
+C5: Increased Cpar to 4.7e-10
+C18: Increased Cpar to 1e-11
+C29: Increased Cpar to 1e-13
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
 
