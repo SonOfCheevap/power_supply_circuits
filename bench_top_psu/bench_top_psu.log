@@ -1,17 +1,17 @@
 LTspice 26.1.1 for Windows
 Circuit: C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
-Start Time: Wed Dec 16 13:50:24 2026
-Options:method=gear trtol=7 cshunt=1p reltol=0.003 vntol=1m abstol=1u
+Start Time: Wed Dec 16 18:07:12 2026
+Options:method=trap trtol=5 cshunt=1e-14 reltol=0.005 vntol=1m abstol=1u nomarch
 
 .step vtarget=5
 solver = Normal
 Maximum thread count: 12
 tnom = 27
 temp = 27
-method = Gear
+method = trap
 abstol = 1e-06
-reltol = 0.003
-trtol = 7
+reltol = 0.005
+trtol = 5
 volttol = 0.001
 C4: Increased Cpar to 4.7e-10
 C9: Increased Cpar to 1e-11
@@ -27,103 +27,11 @@ C23: Increased Cpar to 4.7e-10
 C15: Increased Cpar to 4.7e-10
 C16: Increased Cpar to 1e-11
 C17: Increased Cpar to 1e-13
-C5: Increased Cpar to 4.7e-10
+C5: Increased Cpar to 1e-10
 C18: Increased Cpar to 1e-11
 C29: Increased Cpar to 1e-13
+Early termination of direct N-R iteration.
 Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-
-.step vtarget=12
-Direct Newton iteration failed to find operating point.
-Starting Gmin stepping
-Gmin stepping succeeded in finding the operating point.
-
-
-.step vtarget=35
-Direct Newton iteration failed to find operating point.
-Starting Gmin stepping
-Gmin stepping succeeded in finding the operating point.
-
-
-.step vtarget=75
-Direct Newton iteration succeeded in finding operating point.
-
-.step vtarget=150
-Direct Newton iteration succeeded in finding operating point.
-Total elapsed time: 1318.251 seconds.
-Total iterations: 10690619
-
-Files loaded:
-C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
-C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.dio
-C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.bjt
-C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.mos
-C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\BJT_5mA.lib
-C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\TL431.mod
-
-
-Measurement: vpos_full
-  step	AVG(V(+V,GND_PSU))	FROM	TO
-     1	5.00771434122	0.17	0.199
-     2	11.995917686	0.17	0.199
-     3	34.9577422813	0.17	0.199
-     4	74.8765592064	0.17	0.199
-     5	149.730282822	0.17	0.199
-
-Measurement: vneg_full
-  step	AVG(V(-V,GND_PSU))	FROM	TO
-     1	-5.00771561164	0.17	0.199
-     2	-11.9959227002	0.17	0.199
-     3	-34.9577606835	0.17	0.199
-     4	-74.876607787	0.17	0.199
-     5	-149.730424593	0.17	0.199
-
-Measurement: vpos_rip
-  step	PP(V(+V,GND_PSU))	FROM	TO
-     1	0.0136728696525	0.19	0.195
-     2	0.0244470983744	0.19	0.195
-     3	0.0531203746796	0.19	0.195
-     4	0.106463909149	0.19	0.195
-     5	0.088562309742	0.19	0.195
-
-Measurement: ipri_pk
-  step	MAX(I(R4))	FROM	TO
-     1	8.75584983826	0.16	0.2
-     2	8.39586162567	0.16	0.2
-     3	11.0865802765	0.16	0.2
-     4	9.25788593292	0.16	0.2
-     5	7.19022369385	0.16	0.2
-
-Measurement: vpos_min
-  step	MIN(V(+V,GND_PSU))	FROM	TO
-     1	4.88095229864	0.159	0.17
-     2	11.8650609106	0.159	0.17
-     3	34.7856265306	0.159	0.17
-     4	74.6975522041	0.159	0.17
-     5	148.611494571	0.159	0.17
-
-Measurement: vpos_max
-  step	MAX(V(+V,GND_PSU))	FROM	TO
-     1	5.21892493963	0.199	0.215
-     2	12.211263299	0.199	0.215
-     3	35.2038211823	0.199	0.215
-     4	75.3417100906	0.199	0.215
-     5	150.503421317	0.199	0.215
-
-Measurement: vds_m1_pk
-  step	MAX(V(Drain1,Source))	FROM	TO
-     1	446.886502922	0.16	0.2
-     2	454.466334952	0.16	0.2
-     3	473.87048511	0.16	0.2
-     4	457.001269627	0.16	0.2
-     5	431.160761213	0.16	0.2
-
-Measurement: vr_d1_pk
-  step	MAX(V(D1A,D1C))	FROM	TO
-     1	0.750343322754	0.16	0.2
-     2	0.765426635742	0.16	0.2
-     3	0.816970825195	0.16	0.2
-     4	0.798065185547	0.16	0.2
-     5	0.738357543945	0.16	0.2
