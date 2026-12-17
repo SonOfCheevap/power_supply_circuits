@@ -1,17 +1,17 @@
 LTspice 26.1.1 for Windows
 Circuit: C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
-Start Time: Wed Dec 16 18:12:53 2026
-Options:method=trap trtol=5 cshunt=1e-14 reltol=0.005 vntol=1m abstol=1u nomarch
+Start Time: Wed Dec 16 22:24:28 2026
+Options:method=gear trtol=7 cshunt=1p reltol=0.003 vntol=1m abstol=1u
 
 .step vtarget=5
 solver = Normal
 Maximum thread count: 12
 tnom = 27
 temp = 27
-method = trap
+method = Gear
 abstol = 1e-06
-reltol = 0.005
-trtol = 5
+reltol = 0.003
+trtol = 7
 volttol = 0.001
 C4: Increased Cpar to 4.7e-10
 C9: Increased Cpar to 1e-11
@@ -30,15 +30,56 @@ C17: Increased Cpar to 1e-13
 C5: Increased Cpar to 4.7e-10
 C18: Increased Cpar to 1e-11
 C29: Increased Cpar to 1e-13
+WARNING: Node ac_hot is floating.
+
 Early termination of direct N-R iteration.
 Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
-Gmin stepping succeeded in finding the operating point.
+Singular matrix:  Check node u1:5
+   Iteration No. 12
+Singular matrix:  Check node u1:5
+   Iteration No. 1
+Gmin stepping failed to find operating point. Use".option gminsteps=0" to skip all Gmin stepping.
+Starting source stepping with srcstepmethod=0
+Singular matrix:  Check node u1:5
+   Iteration No. 36
+Singular matrix:  Check node u1:5
+   Iteration No. 14
+Singular matrix:  Check node u1:5
+   Iteration No. 13
+Singular matrix:  Check node u1:5
+   Iteration No. 6
+Singular matrix:  Check node u1:5
+   Iteration No. 4
+Singular matrix:  Check node u1:5
+   Iteration No. 4
+Singular matrix:  Check node u1:5
+   Iteration No. 17
+Starting source stepping with srcstepmethod=1
+Source stepping failed to find operating point. Use ".options srcsteps=0" to skip all source stepping.
+Starting Gmin stepping level 2
+Gmin stepping level 2 succeeded in finding the operating point.
+
+
+.step vtarget=12
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping failed to find operating point. Use".option gminsteps=0" to skip all Gmin stepping.
+Starting source stepping with srcstepmethod=1
+Source stepping succeeded in finding the operating point.
+
+
+.step vtarget=36
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping failed to find operating point. Use".option gminsteps=0" to skip all Gmin stepping.
+Starting source stepping with srcstepmethod=1
+Source stepping succeeded in finding the operating point.
 
 
 Simulation stopped by user.
-Total elapsed time: 48.852 seconds.
-Total iterations: 2269963
+Total elapsed time: 1049.411 seconds.
+Total iterations: 1907913
 
 Files loaded:
 C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
@@ -47,4 +88,5 @@ C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.bjt
 C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.mos
 C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\BJT_5mA.lib
 C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\TL431.mod
+C:\users\BigPierogi\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
 
