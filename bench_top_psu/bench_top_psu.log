@@ -1,6 +1,6 @@
 LTspice 26.1.1 for Windows
 Circuit: C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
-Start Time: Thu Dec 17 15:01:16 2026
+Start Time: Thu Dec 17 15:09:34 2026
 Options:method=gear trtol=7 cshunt=1p reltol=0.003 vntol=1m abstol=1u
 
 .step vtarget=5
@@ -37,3 +37,363 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
+
+.step vtarget=12
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step vtarget=36
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step vtarget=150
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 2961.802 seconds.
+Total iterations: 27862140
+
+Files loaded:
+C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\bench_top_psu.net
+C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\users\BigPierogi\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\BJT_5mA.lib
+C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\regulators.lib
+C:\users\BigPierogi\Documents\power_supply_circuits\bench_top_psu\TL431.mod
+C:\users\BigPierogi\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
+
+Measurement: vpos_start_pk
+  step	MAX(V(+V,GND_PSU))	FROM	TO
+     1	10.5418602824	0.01	0.139
+     2	15.1253532171	0.01	0.139
+     3	38.5614571571	0.01	0.139
+     4	152.04803741	0.01	0.139
+
+Measurement: ipri_start_pk
+  step	MAX(I(R4))	FROM	TO
+     1	12.7868432999	0.001	0.139
+     2	12.8142852783	0.001	0.139
+     3	12.8132658005	0.001	0.139
+     4	12.355134964	0.001	0.139
+
+Measurement: vpos_bal
+  step	AVG(V(+V,GND_PSU))	FROM	TO
+     1	4.99239579224	0.165	0.198333
+     2	11.9825174804	0.165	0.198333
+     3	35.9480179423	0.165	0.198333
+     4	149.773766328	0.165	0.198333
+
+Measurement: vneg_bal
+  step	AVG(V(-V,GND_PSU))	FROM	TO
+     1	-4.99239322911	0.165	0.198333
+     2	-11.9825148685	0.165	0.198333
+     3	-35.9480150573	0.165	0.198333
+     4	-149.773761308	0.165	0.198333
+
+Measurement: vpos_rip
+  step	PP(V(+V,GND_PSU))	FROM	TO
+     1	0.0128932893276	0.19	0.198333
+     2	0.024742513895	0.19	0.198333
+     3	0.0651739537716	0.19	0.198333
+     4	0.12579780817	0.19	0.198333
+
+Measurement: vneg_rip
+  step	PP(V(-V,GND_PSU))	FROM	TO
+     1	0.0129542648792	0.19	0.198333
+     2	0.0248057246208	0.19	0.198333
+     3	0.065311178565	0.19	0.198333
+     4	0.125880658627	0.19	0.198333
+
+Measurement: vpos_droop
+  step	MIN(V(+V,GND_PSU))	FROM	TO
+     1	4.92295593023	0.1395	0.155
+     2	11.898663342	0.1395	0.155
+     3	35.795982264	0.1395	0.155
+     4	149.142550707	0.1395	0.155
+
+Measurement: vpos_oversht
+  step	MAX(V(+V,GND_PSU))	FROM	TO
+     1	5.13884782791	0.1995	0.22
+     2	12.0299925506	0.1995	0.22
+     3	36.0809693336	0.1995	0.22
+     4	150.376595974	0.1995	0.22
+
+Measurement: vpos_unba
+  step	AVG(V(+V,GND_PSU))	FROM	TO
+     1	4.87680880097	0.275	0.294
+     2	11.8300366053	0.275	0.294
+     3	35.2434355529	0.275	0.294
+     4	149.235525595	0.275	0.294
+
+Measurement: vneg_unba
+  step	AVG(V(-V,GND_PSU))	FROM	TO
+     1	-5.10799264224	0.275	0.294
+     2	-12.1349498435	0.275	0.294
+     3	-36.6522028861	0.275	0.294
+     4	-150.318243577	0.275	0.294
+
+Measurement: vpos_unbb
+  step	AVG(V(+V,GND_PSU))	FROM	TO
+     1	5.10799663588	0.325	0.344
+     2	12.1349137791	0.325	0.344
+     3	36.6522108257	0.325	0.344
+     4	150.309413814	0.325	0.344
+
+Measurement: vneg_unbb
+  step	AVG(V(-V,GND_PSU))	FROM	TO
+     1	-4.87680033761	0.325	0.344
+     2	-11.8300000065	0.325	0.344
+     3	-35.2436398891	0.325	0.344
+     4	-149.245801341	0.325	0.344
+
+Measurement: vds_m1_hi
+  step	MAX(V(Drain1,Source))	FROM	TO
+     1	403.864899233	0.365	0.399
+     2	406.311534107	0.365	0.399
+     3	407.470030955	0.365	0.399
+     4	379.428565162	0.365	0.399
+
+Measurement: vds_m2_hi
+  step	MAX(V(Drain2,Source))	FROM	TO
+     1	404.570043936	0.365	0.399
+     2	406.152002037	0.365	0.399
+     3	406.034719867	0.365	0.399
+     4	379.384371897	0.365	0.399
+
+Measurement: vr_d1_hi
+  step	MAX(V(D1C,D3C))	FROM	TO
+     1	609.386871338	0.365	0.399
+     2	618.026092529	0.365	0.399
+     3	624.574310303	0.365	0.399
+     4	524.810302734	0.365	0.399
+
+Measurement: vr_d3_hi
+  step	MAX(V(D3C,D3A))	FROM	TO
+     1	605.597137451	0.365	0.399
+     2	617.909423828	0.365	0.399
+     3	626.207580566	0.365	0.399
+     4	524.564483643	0.365	0.399
+
+Measurement: vpin_max_hi
+  step	MAX(V(PIN))	FROM	TO
+     1	184.854537964	0.365	0.399
+     2	183.593414307	0.365	0.399
+     3	181.976028442	0.365	0.399
+     4	180.881637573	0.365	0.399
+
+Measurement: ipri_pk_hi
+  step	MAX(I(R4))	FROM	TO
+     1	9.40039825439	0.365	0.399
+     2	8.98343372345	0.365	0.399
+     3	8.33407306671	0.365	0.399
+     4	6.73720169067	0.365	0.399
+
+Measurement: vpos_lo
+  step	AVG(V(+V,GND_PSU))	FROM	TO
+     1	4.99219315228	0.433333	0.466667
+     2	11.9820085477	0.433333	0.466667
+     3	35.945845262	0.433333	0.466667
+     4	149.751676653	0.433333	0.466667
+
+Measurement: vneg_lo
+  step	AVG(V(-V,GND_PSU))	FROM	TO
+     1	-4.99219060128	0.433333	0.466667
+     2	-11.9820059362	0.433333	0.466667
+     3	-35.9458424536	0.433333	0.466667
+     4	-149.751671842	0.433333	0.466667
+
+Measurement: vpin_min_lo
+  step	MIN(V(PIN))	FROM	TO
+     1	176.084976196	0.433333	0.466667
+     2	168.181289673	0.433333	0.466667
+     3	144.145889282	0.433333	0.466667
+     4	139.030654907	0.433333	0.466667
+
+Measurement: vcc_min_lo
+  step	MIN(V(VCC))	FROM	TO
+     1	13.4908666611	0.433333	0.466667
+     2	13.3901786804	0.433333	0.466667
+     3	13.0850658417	0.433333	0.466667
+     4	12.8573379517	0.433333	0.466667
+
+Measurement: viso_min_lo
+  step	MIN(V(VISO,GND_PSU))	FROM	TO
+     1	14.9965026677	0.433333	0.466667
+     2	14.9962700903	0.433333	0.466667
+     3	14.9959681928	0.433333	0.466667
+     4	14.9962996542	0.433333	0.466667
+
+Measurement: ipri_ovl_pk
+  step	MAX(I(R4))	FROM	TO
+     1	13.0963878632	0.467	0.486
+     2	12.4470672607	0.467	0.486
+     3	12.0416965485	0.467	0.486
+     4	7.66694545746	0.467	0.486
+
+Measurement: vpos_ovl_min
+  step	MIN(V(+V,GND_PSU))	FROM	TO
+     1	4.97575125098	0.467	0.486
+     2	11.9508155286	0.467	0.486
+     3	35.8937606215	0.467	0.486
+     4	149.69353354	0.467	0.486
+
+Measurement: vpos_rec
+  step	AVG(V(+V,GND_PSU))	FROM	TO
+     1	4.99239082173	0.51	0.529
+     2	11.9825480329	0.51	0.529
+     3	35.9480052384	0.51	0.529
+     4	149.777803741	0.51	0.529
+
+Measurement: vneg_rec
+  step	AVG(V(-V,GND_PSU))	FROM	TO
+     1	-4.99238772506	0.51	0.529
+     2	-11.9825448562	0.51	0.529
+     3	-35.9480015996	0.51	0.529
+     4	-149.777795323	0.51	0.529
+
+Measurement: p_out
+  step	AVG(V(+V,GND_PSU)*I(B1)+V(GND_PSU,-V)*I(B2))	FROM	TO
+     1	24.9619725534	0.165	0.198333
+     2	59.9125808724	0.165	0.198333
+     3	179.740082499	0.165	0.198333
+     4	299.547527636	0.165	0.198333
+
+Measurement: p_in_ac
+  step	AVG(-V(AC_HOT,netural)*I(B_AC))	FROM	TO
+     1	37.9774343895	0.165	0.198333
+     2	74.465580754	0.165	0.198333
+     3	200.246842201	0.165	0.198333
+     4	317.715491105	0.165	0.198333
+
+Measurement: eff_pct
+  step	100*P_out/P_in_ac
+     1	65.7284330936
+     2	80.4567429217
+     3	89.7592593837
+     4	94.281687869
+
+Measurement: p_loss_tot
+  step	P_in_ac-P_out
+     1	13.0154618361
+     2	14.5529998816
+     3	20.5067597021
+     4	18.1679634698
+
+Measurement: p_m1
+  step	AVG(V(Drain1,Source)*Id(M1))	FROM	TO
+     1	1.78304023764	0.165	0.198333
+     2	2.1510261087	0.165	0.198333
+     3	3.23108231619	0.165	0.198333
+     4	2.25784508195	0.165	0.198333
+
+Measurement: p_m2
+  step	AVG(V(Drain2,Source)*Id(M2))	FROM	TO
+     1	1.77788323205	0.165	0.198333
+     2	2.14333435442	0.165	0.198333
+     3	3.23444234723	0.165	0.198333
+     4	2.26076383693	0.165	0.198333
+
+Measurement: p_d1
+  step	AVG(V(D3C,D1C)*I(D1))	FROM	TO
+     1	0.707752009007	0.165	0.198333
+     2	0.716752814977	0.165	0.198333
+     3	0.747546892906	0.165	0.198333
+     4	0.281938943668	0.165	0.198333
+
+Measurement: p_d3
+  step	AVG(V(D3A,D3C)*I(D3))	FROM	TO
+     1	0.706949547582	0.165	0.198333
+     2	0.717331176482	0.165	0.198333
+     3	0.747667430033	0.165	0.198333
+     4	0.281938707759	0.165	0.198333
+
+Measurement: p_r4
+  step	AVG(I(R4)*I(R4)*0.05)	FROM	TO
+     1	0.0850766257752	0.165	0.198333
+     2	0.149226301832	0.165	0.198333
+     3	0.399850227295	0.165	0.198333
+     4	0.402046957118	0.165	0.198333
+
+Measurement: p_r13
+  step	AVG(I(R13)*I(R13)*22k)	FROM	TO
+     1	1.51386119541	0.165	0.198333
+     2	1.60952809327	0.165	0.198333
+     3	1.70931722947	0.165	0.198333
+     4	1.32840745977	0.165	0.198333
+
+Measurement: p_r14
+  step	AVG(I(R14)*I(R14)*22k)	FROM	TO
+     1	1.51424215197	0.165	0.198333
+     2	1.60861706275	0.165	0.198333
+     3	1.70880050222	0.165	0.198333
+     4	1.3283924151	0.165	0.198333
+
+Measurement: p_r21
+  step	AVG(I(R21)*I(R21)*180)	FROM	TO
+     1	0.616250704648	0.165	0.198333
+     2	0.555411831967	0.165	0.198333
+     3	0.575440563171	0.165	0.198333
+     4	0.399805090167	0.165	0.198333
+
+Measurement: p_r28
+  step	AVG(I(R28)*I(R28)*82)	FROM	TO
+     1	1.46894460366	0.165	0.198333
+     2	1.3471135843	0.165	0.198333
+     3	1.32119568315	0.165	0.198333
+     4	0.997736546055	0.165	0.198333
+
+Measurement: p_r3_bleed
+  step	AVG(I(R3)*I(R3)*33k)	FROM	TO
+     1	0.000755273457746	0.165	0.198333
+     2	0.00435093225807	0.165	0.198333
+     3	0.039159401566	0.165	0.198333
+     4	0.679763086344	0.165	0.198333
+
+Measurement: i_c22_rms
+  step	RMS(I(C22))	FROM	TO
+     1	0.698186219261	0.165	0.198333
+     2	1.03780003366	0.165	0.198333
+     3	1.92937034166	0.165	0.198333
+     4	2.36948709526	0.165	0.198333
+
+Measurement: i_c4_rms
+  step	RMS(I(C4))	FROM	TO
+     1	0.0801905074063	0.165	0.198333
+     2	0.175206929347	0.165	0.198333
+     3	0.440974377755	0.165	0.198333
+     4	0.456494814667	0.165	0.198333
+
+Measurement: i_l2_rms
+  step	RMS(I(L2))	FROM	TO
+     1	0.93838784873	0.165	0.198333
+     2	1.23584156529	0.165	0.198333
+     3	2.01417779767	0.165	0.198333
+     4	2.01355795963	0.165	0.198333
+
+Measurement: i_l1_rms
+  step	RMS(I(L1))	FROM	TO
+     1	0.499014925502	0.165	0.198333
+     2	0.687663627748	0.165	0.198333
+     3	1.14171806408	0.165	0.198333
+     4	1.01747710429	0.165	0.198333
+
+Measurement: i_l5_rms
+  step	RMS(I(L5))	FROM	TO
+     1	2.50152798574	0.165	0.198333
+     2	2.50679957108	0.165	0.198333
+     3	2.54147943651	0.165	0.198333
+     4	1.10747102261	0.165	0.198333
+
+Measurement: i_l5_pk
+  step	MAX(abs(I(L5)))	FROM	TO
+     1	2.65419983864	0.165	0.198333
+     2	2.81677317619	0.165	0.198333
+     3	3.28097701073	0.165	0.198333
+     4	1.92899489403	0.165	0.198333
